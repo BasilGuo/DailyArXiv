@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - October 31, 2026
+title: Latest 15 Papers - November 30, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -59,6 +59,7 @@ labels: documentation
 ## RPKI
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Beyond the Next Hop: Measuring Data-Plane Forwarding for RPKI-Invalid Prefixes in the Wild](https://arxiv.org/abs/2603.29207v2)** | 2026-11-25 | <details><summary>19 pa...</summary><p>19 pages, 16 figures, 3 tables. Corresponding author: Yahui Li</p></details> |
 | **[The Fault in Our Drafts: Vulnerabilities in RPKI Specification and Software](https://arxiv.org/abs/2605.26986v1)** | 2026-05-26 | <details><summary>Publi...</summary><p>Published at IEEE S&P 2026</p></details> |
 | **[Batch Me If You Can: Coverage-guided RPKI Fuzzing at Scale](https://arxiv.org/abs/2605.26651v1)** | 2026-05-26 | <details><summary>Publi...</summary><p>Published at IEEE S&P 2026</p></details> |
 | **[pqRPKI: A Practical RPKI Architecture for the Post-Quantum Era](https://arxiv.org/abs/2603.06968v1)** | 2026-03-07 |  |
@@ -73,7 +74,6 @@ labels: documentation
 | **[The CURE To Vulnerabilities in RPKI Validation](https://arxiv.org/abs/2312.01872v1)** | 2023-12-04 | <details><summary>Accep...</summary><p>Accepted for publication in NDSS '24</p></details> |
 | **[Keep Your Friends Close, but Your Routeservers Closer: Insights into RPKI Validation in the Internet](https://arxiv.org/abs/2303.11772v1)** | 2023-03-21 | <details><summary>Accep...</summary><p>Accepted for USENIX Security '23</p></details> |
 | **[Stalloris: RPKI Downgrade Attack](https://arxiv.org/abs/2205.06064v1)** | 2022-05-12 |  |
-| **[Rpkiller: Threat Analysis from an RPKI Relying Party Perspective](https://arxiv.org/abs/2203.00993v1)** | 2022-03-02 | 17 pages |
 
 ## SAV
 | **Title** | **Date** | **Comment** |

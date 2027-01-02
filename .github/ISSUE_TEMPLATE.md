@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - January 01, 2027
+title: Latest 15 Papers - January 02, 2027
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
